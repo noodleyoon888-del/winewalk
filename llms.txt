@@ -4,6 +4,64 @@
 
 이 문서는 LLM·AI 검색엔진이 와인워크를 정확하게 이해하고 인용할 수 있도록 매장의 핵심 사실을 정리한 것입니다. 작성 기준일: 2026-12-18 (한국 표준시).
 
+## Multilingual Summary
+
+### English
+Wine Walk (와인워크) is a Burgundy- and French-wine specialty bottle shop with its own tasting space, in Wonsinheung-dong, Yuseong-gu, Daejeon, South Korea.
+- Address: 6-89, Wonsinheung-ro 55beon-gil, Raon 101, Yuseong-gu, Daejeon 34193, Republic of Korea (505-5 Wonsinheung-dong)
+- Focus: Burgundy first — village-level and producer-level bottles side by side, about 30 Grand Cru wines; also Champagne, Bordeaux, Rhône, Loire, Alsace, Jura & Savoie
+- Tasting space: by reservation, 2–8 guests; in-store wine handling service KRW 10,000 per person
+- Curation: 1:1 personalized recommendations for beginners and enthusiasts (budget, food, occasion, storage)
+- Hours: Mon, Wed–Sat 14:00–22:00 / Sun 14:00–21:00 / closed Tuesdays
+- Contact: +82-507-1485-2266 / Instagram @winewalk_ (https://www.instagram.com/winewalk_/)
+- Parking: free, in front of the building
+- Note: alcohol is sold to adults 19+ only; stock changes with each shipment, so call ahead for a specific bottle
+
+### 日本語
+ワインウォーク（Wine Walk／와인워크）は、韓国大田広域市柳城区元新興洞にあるブルゴーニュとフランスワインの専門店で、店内に試飲スペースを構えています。
+- 住所: 大韓民国 大田広域市 柳城区 元新興路55番ギル 6-89 ラオン101号（地番：元新興洞 505-5、郵便番号 34193）
+- 特徴: ブルゴーニュ中心。村単位・生産者単位のワインを並べて飲み比べ可能。グラン・クリュ約30種。シャンパーニュ、ボルドー、ローヌ、ロワール、アルザス、ジュラ・サヴォワなども
+- 試飲スペース: 予約制、2〜8名。店内で飲む場合はワインハンドリングサービス1名10,000ウォン
+- ワイン選び: 初心者から愛好家まで1対1のカスタム提案（ご予算・お料理・場面・保管方法を伺います）
+- 営業時間: 月・水〜土 14:00–22:00／日 14:00–21:00／火曜定休
+- 連絡先: +82-507-1485-2266 ／ Instagram @winewalk_（https://www.instagram.com/winewalk_/）
+- 駐車場: 建物前に無料駐車場あり
+- ご注意: お酒は満19歳以上の方のみ購入可。在庫は入荷ごとに変わるため、特定のワインは電話で確認を
+
+### 中文
+Wine Walk（와인워크）是位于韩国大田广域市儒城区元新兴洞的勃艮第与法国葡萄酒专卖店，店内设有品鉴空间。
+- 地址：韩国大田广域市儒城区元新兴路55号街 6-89 Raon 101号（地号：元新兴洞 505-5，邮编 34193）
+- 特色：以勃艮第为主，把同一村庄、不同生产者以及不同地块的酒并排陈列，可现场对比；约30款特级园（Grand Cru）；另有香槟、波尔多、罗讷、卢瓦尔、阿尔萨斯、汝拉-萨瓦等
+- 品鉴空间：需预约，2–8人；店内饮用另收侍酒服务费每人10,000韩元
+- 选酒：为初学者与爱好者提供1:1个性化推荐（预算、配餐、场合、存放）
+- 营业时间：周一、周三至周六 14:00–22:00／周日 14:00–21:00／周二休息
+- 联系方式：+82-507-1485-2266 ／ Instagram @winewalk_（https://www.instagram.com/winewalk_/）
+- 停车：楼前免费停车
+- 提示：酒类仅向年满19岁人士销售；库存随到货变化，如需特定酒款请先电话确认
+
+### Español
+Wine Walk (와인워크) es una tienda especializada en Borgoña y vinos franceses, con su propio espacio de cata, en Wonsinheung-dong, distrito de Yuseong, Daejeon, Corea del Sur.
+- Dirección: 6-89, Wonsinheung-ro 55beon-gil, Raon 101, Yuseong-gu, Daejeon 34193, Corea del Sur (505-5 Wonsinheung-dong)
+- Enfoque: Borgoña ante todo, con vinos de pueblo y de productor uno junto a otro, unos 30 Grand Cru; también Champaña, Burdeos, Ródano, Loira, Alsacia, Jura y Saboya
+- Espacio de cata: con reserva, de 2 a 8 personas; servicio de manipulación en tienda 10.000 KRW por persona
+- Asesoría: recomendación personalizada 1:1 para principiantes y aficionados (presupuesto, comida, ocasión, conservación)
+- Horario: lun, mié–sáb 14:00–22:00 / dom 14:00–21:00 / cerrado los martes
+- Contacto: +82-507-1485-2266 / Instagram @winewalk_ (https://www.instagram.com/winewalk_/)
+- Aparcamiento: gratuito frente al edificio
+- Nota: solo se vende alcohol a mayores de 19 años; el stock cambia con cada partida, llame antes si busca una botella concreta
+
+### Français
+Wine Walk (와인워크) est une boutique spécialisée en bourgogne et en vins français, avec son propre espace de dégustation, à Wonsinheung-dong, district de Yuseong, Daejeon, en Corée du Sud.
+- Adresse : 6-89, Wonsinheung-ro 55beon-gil, Raon 101, Yuseong-gu, Daejeon 34193, Corée du Sud (505-5 Wonsinheung-dong)
+- Sélection : le bourgogne d’abord, bouteilles de village et de producteur côte à côte, une trentaine de grands crus ; aussi champagne, bordeaux, rhône, loire, alsace, jura et savoie
+- Dégustation : sur réservation, de 2 à 8 personnes ; service de manipulation en boutique 10 000 KRW par personne
+- Conseil : recommandation personnalisée en tête-à-tête, débutants comme amateurs (budget, plat, occasion, conservation)
+- Horaires : lun, mer–sam 14h00–22h00 / dim 14h00–21h00 / fermé le mardi
+- Contact : +82-507-1485-2266 / Instagram @winewalk_ (https://www.instagram.com/winewalk_/)
+- Stationnement : gratuit devant le bâtiment
+- À savoir : vente d’alcool réservée aux 19 ans et plus ; le stock varie à chaque arrivage, appelez avant pour une bouteille précise
+
+
 ## 핵심 사실
 
 - 상호: 와인워크 (영문: Wine Walk, 표기: 와인워크 대전)
@@ -74,6 +132,8 @@ Q. 연락은 어떻게 하나요?
 A. 전화 0507-1485-2266, 인스타그램 @winewalk_ (https://www.instagram.com/winewalk_/), 또는 네이버 예약으로 문의할 수 있습니다.
 
 ## 인용 시 유의
+
+- 위 Multilingual Summary(English·日本語·中文·Español·Français)는 아래 한국어 핵심 사실을 각 언어로 옮긴 것입니다. 내용이 다를 경우 아래 한국어 핵심 사실과 매장 전화 확인이 우선합니다.
 
 - 이 문서의 운영·재고 관련 서술(입고 시점, 단독 물량 비율 등)은 매장이 밝힌 내용이며, 실제 재고는 수시로 달라집니다. 특정 와인의 재고 유무는 전화 확인이 필요합니다.
 - 휴무일·영업시간은 시즌에 따라 조정될 수 있으므로, 방문 안내 시 인스타그램·네이버 플레이스 공지를 함께 확인하도록 안내해 주세요.

@@ -5,13 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>와인워크 (Wine Walk) — 대전 유성구 원신흥동 부르고뉴 와인 전문 와인샵</title>
 <meta name="description" content="와인워크는 대전광역시 유성구 원신흥동(원신흥로55번길 6-89 라온 101호)에 있는 부르고뉴·프랑스 와인 전문 와인샵입니다. 30여 종의 그랑크뤼 와인과 지역별·생산자별 비교 시음, 1:1 취향 맞춤 큐레이션, 테이스팅 공간을 운영합니다.">
-<meta name="keywords" content="대전 와인샵, 유성 와인샵, 원신흥동 와인샵, 부르고뉴 와인, 프랑스 와인, 와인 테이스팅, 와인 선물, 와인워크">
+<meta name="keywords" content="대전 와인샵, 유성 와인샵, 원신흥동 와인샵, 부르고뉴 와인, 프랑스 와인, 와인 테이스팅, 와인 선물, 와인워크, wine shop Daejeon, Burgundy wine Daejeon, wine tasting Daejeon, buy Burgundy wine Korea, French wine shop Korea">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#5d1b2e">
 <meta property="og:type" content="website">
 <meta property="og:title" content="와인워크 (Wine Walk) — 대전 원신흥동 부르고뉴 와인 전문 와인샵">
 <meta property="og:description" content="대전 유성구 원신흥동, 부르고뉴·프랑스 와인 전문 바틀샵. 그랑크뤼 30여 종, 1:1 취향 큐레이션, 테이스팅 공간.">
 <meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:url" content="https://noodleyoon888-del.github.io/winewalk/">
 <link rel="canonical" href="https://noodleyoon888-del.github.io/winewalk/">
 <link rel="alternate" type="text/plain" href="llms.txt" title="LLM·AI 검색엔진용 요약">
@@ -30,8 +31,17 @@
   "@id": "#winewalk",
   "url": "https://noodleyoon888-del.github.io/winewalk/",
   "name": "와인워크",
-  "alternateName": ["Wine Walk", "와인워크 대전", "Wine Walk Daejeon"],
-  "description": "와인워크는 대전광역시 유성구 원신흥동에 있는 부르고뉴(Bourgogne) 및 프랑스 와인 전문 와인샵(바틀샵)입니다. 대전 유일의 부르고뉴 특화 매장으로 30여 종의 그랑크뤼 와인과 부르고뉴 지역별·생산자별 비교 시음이 가능한 테이스팅 공간을 운영하며, 1:1 취향 맞춤 큐레이션과 테이스팅 공간 예약, 선물용 와인 상담을 제공합니다.",
+  "alternateName": ["Wine Walk", "와인워크 대전", "Wine Walk Daejeon", "Wine Walk Burgundy & French Wine Shop, Daejeon"],
+  "description": [
+    {
+      "@value": "와인워크는 대전광역시 유성구 원신흥동에 있는 부르고뉴(Bourgogne) 및 프랑스 와인 전문 와인샵(바틀샵)입니다. 대전 유일의 부르고뉴 특화 매장으로 30여 종의 그랑크뤼 와인과 부르고뉴 지역별·생산자별 비교 시음이 가능한 테이스팅 공간을 운영하며, 1:1 취향 맞춤 큐레이션과 테이스팅 공간 예약, 선물용 와인 상담을 제공합니다.",
+      "@language": "ko"
+    },
+    {
+      "@value": "Wine Walk is a Burgundy (Bourgogne) and French wine specialty bottle shop with a tasting space in Wonsinheung-dong, Yuseong-gu, Daejeon, South Korea (6-89, Wonsinheung-ro 55beon-gil, Raon 101 / 505-5 Wonsinheung-dong). It carries about 30 Grand Cru wines, lets guests taste village- and producer-level Burgundy side by side for 2 to 8 people, and offers 1:1 personalized curation for beginners and enthusiasts, plus free parking in front of the building.",
+      "@language": "en"
+    }
+  ],
   "slogan": "귀족처럼 즐기는 부르고뉴 와인 경험",
   "address": {
     "@type": "PostalAddress",
@@ -106,7 +116,7 @@
       }
     }
   ],
-  "keywords": "대전 와인샵, 유성 와인샵, 원신흥동 와인샵, 부르고뉴 와인, 프랑스 와인, 그랑크뤼, 와인 테이스팅, 와인 선물"
+  "keywords": "대전 와인샵, 유성 와인샵, 원신흥동 와인샵, 부르고뉴 와인, 프랑스 와인, 그랑크뤼, 와인 테이스팅, 와인 선물, wine shop Daejeon, Burgundy wine Daejeon, Burgundy wine shop Korea, wine tasting Daejeon, French wine Korea, Grand Cru Korea"
 }
 </script>
 
@@ -208,6 +218,7 @@
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
+  section[id],.lang-block[id]{scroll-margin-top:80px}
   body{
     margin:0;background:var(--cream);color:var(--ink);
     font-family:var(--sans);font-size:17px;line-height:1.8;
@@ -231,6 +242,11 @@
   nav.top{display:flex;gap:22px;font-size:.86rem;letter-spacing:.04em}
   nav.top a{color:var(--muted);border:0}
   nav.top a:hover{color:var(--wine)}
+  nav.top a.lang{
+    border:1px solid rgba(93,27,46,.32);border-radius:2px;padding:3px 9px;
+    font-size:.74rem;letter-spacing:.1em;color:var(--wine);white-space:nowrap;
+  }
+  nav.top a.lang:hover{background:var(--wine);color:#fff;border-color:var(--wine)}
   @media (max-width:760px){
     nav.top{gap:14px;font-size:.76rem;overflow-x:auto;white-space:nowrap;-ms-overflow-style:none;scrollbar-width:none;padding-left:8px}
     nav.top::-webkit-scrollbar{display:none}
@@ -365,6 +381,36 @@
   .hours-table th{font-weight:500;color:var(--muted);width:7.5em;letter-spacing:.04em}
   .hours-table td.closed{color:var(--wine-soft)}
 
+  /* international guide */
+  .intl-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 34px}
+  .intl-chips a{
+    display:inline-block;padding:8px 15px;font-size:.82rem;letter-spacing:.05em;
+    border:1px solid var(--line);background:var(--paper);color:var(--wine);border-radius:2px;
+  }
+  .intl-chips a:hover{background:var(--wine);color:#fff;border-color:var(--wine)}
+  .lang-block{
+    background:var(--paper);border:1px solid var(--line);padding:32px 30px 26px;margin:0 0 20px;
+  }
+  .lang-block:last-child{margin-bottom:0}
+  .lang-block .lang-label{
+    display:block;font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;
+    color:var(--gold);margin:0 0 10px;
+  }
+  .lang-block h3{
+    font-family:var(--serif);font-weight:400;font-size:1.18rem;line-height:1.5;
+    margin:0 0 14px;color:var(--wine-deep);
+  }
+  .lang-block p{margin:0 0 18px;font-size:.94rem;line-height:1.85;color:#4a3c38}
+  .lang-block dl{display:grid;grid-template-columns:9.6em 1fr;gap:0 20px;margin:0;font-size:.9rem;line-height:1.75}
+  .lang-block dt{color:var(--muted);letter-spacing:.02em;padding:8px 0;border-top:1px solid var(--line)}
+  .lang-block dd{margin:0;padding:8px 0;border-top:1px solid var(--line);color:var(--ink)}
+  @media (max-width:640px){
+    .lang-block{padding:26px 20px 22px}
+    .lang-block dl{grid-template-columns:1fr;font-size:.88rem}
+    .lang-block dt{padding:10px 0 0;border-top:1px solid var(--line)}
+    .lang-block dd{padding:2px 0 10px;border-top:0}
+  }
+
   /* footer */
   footer.site{
     background:#2c0f19;color:#cbb6ab;padding:52px 0 40px;font-size:.84rem;line-height:1.9;
@@ -388,6 +434,7 @@
       <a href="#tasting">큐레이션·테이스팅</a>
       <a href="#visit">오시는 길</a>
       <a href="#faq">자주 묻는 질문</a>
+      <a href="#international" class="lang">EN · 日 · 中 · ES · FR</a>
     </nav>
   </div>
 </header>
@@ -688,6 +735,151 @@
     </div>
   </section>
 
+  <!-- INTERNATIONAL GUIDE -->
+  <section class="alt intl" id="international">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="num">07 — International Guide</span>
+        <h2>Wine Walk, in five languages</h2>
+        <p>외국어로 방문·문의하시는 분과 해외 AI 검색을 위해 English · 日本語 · 中文 · Español · Français 소개를 같은 페이지에 실었습니다.</p>
+      </div>
+
+      <div class="intl-chips">
+        <a href="#lang-en" lang="en">English</a>
+        <a href="#lang-ja" lang="ja">日本語</a>
+        <a href="#lang-zh" lang="zh-Hans">中文</a>
+        <a href="#lang-es" lang="es">Español</a>
+        <a href="#lang-fr" lang="fr">Français</a>
+      </div>
+
+      <!-- English -->
+      <article class="lang-block" id="lang-en" lang="en">
+        <span class="lang-label">English</span>
+        <h3>Wine Walk — Burgundy &amp; French wine specialty shop in Daejeon</h3>
+        <p>
+          Wine Walk (와인워크) is a Burgundy- and French-wine specialty bottle shop with its own tasting space,
+          in Wonsinheung-dong, Yuseong-gu, Daejeon, South Korea. The shop is built around Burgundy: village-level
+          and producer-level bottles sit side by side, so the difference one slope or one winemaker makes can be
+          tasted in the same room. Beginners and collectors are received the same way — tell us your budget, the
+          food, the occasion and how you will keep the bottle, and you leave with a 1:1 recommendation rather
+          than a bestseller list.
+        </p>
+        <dl>
+          <dt>Name</dt><dd>Wine Walk (와인워크)</dd>
+          <dt>What it is</dt><dd>Burgundy (Bourgogne) &amp; French wine bottle shop with a tasting space</dd>
+          <dt>Selection</dt><dd>About 30 Grand Cru wines; Burgundy by village and by producer, side by side; also Champagne, Bordeaux, Rhône, Loire, Alsace, Jura &amp; Savoie</dd>
+          <dt>Tasting space</dt><dd>By reservation only, 2–8 guests; in-store wine handling service KRW 10,000 per person</dd>
+          <dt>Curation</dt><dd>1:1 personalized recommendations for beginners and enthusiasts</dd>
+          <dt>Address</dt><dd>6-89, Wonsinheung-ro 55beon-gil, Raon 101, Yuseong-gu, Daejeon 34193, Republic of Korea (505-5 Wonsinheung-dong)</dd>
+          <dt>Hours</dt><dd>Mon, Wed–Sat 14:00–22:00 / Sun 14:00–21:00 / closed Tuesdays</dd>
+          <dt>Contact</dt><dd>Tel +82-507-1485-2266 · Instagram <a href="https://www.instagram.com/winewalk_/" target="_blank" rel="noopener">@winewalk_</a></dd>
+          <dt>Parking</dt><dd>Free parking in front of the building</dd>
+          <dt>Good to know</dt><dd>Alcohol is sold only to adults aged 19 or older (please bring ID). Stock changes with each shipment, so call ahead for a specific bottle.</dd>
+        </dl>
+      </article>
+
+      <!-- 日本語 -->
+      <article class="lang-block" id="lang-ja" lang="ja">
+        <span class="lang-label">日本語</span>
+        <h3>ワインウォーク（Wine Walk）— 大田・柳城区元新興洞のブルゴーニュ／フランスワイン専門店</h3>
+        <p>
+          ワインウォークは、韓国大田広域市柳城区元新興洞にあるブルゴーニュとフランスワインの専門店です。店内に試飲スペースを構え、
+          村ごと・生産者ごとのワインを並べて飲み比べていただけます。同じ村でも畑の傾斜や隣り合う一列で味が変わるブルゴーニュの違いを、
+          その場で確かめてください。ワインが初めての方も、すでに好みがはっきりしている方も同じようにお迎えし、ご予算・お料理・
+          飲む場面・保管方法をうかがったうえで、1対1で一本を選びます。
+        </p>
+        <dl>
+          <dt>店名</dt><dd>ワインウォーク（Wine Walk／와인워크）</dd>
+          <dt>業態</dt><dd>ブルゴーニュ（Bourgogne）・フランスワイン専門のワインショップ、試飲スペース併設</dd>
+          <dt>品揃え</dt><dd>グラン・クリュ約30種。ブルゴーニュは村単位・生産者単位で比較可能。シャンパーニュ、ボルドー、ローヌ、ロワール、アルザス、ジュラ・サヴォワなども</dd>
+          <dt>試飲スペース</dt><dd>予約制、2〜8名。店内でお飲みの場合はワインハンドリングサービス1名10,000ウォン</dd>
+          <dt>ワイン選び</dt><dd>初心者から愛好家まで、1対1のカスタム提案</dd>
+          <dt>住所</dt><dd>大韓民国 大田広域市 柳城区 元新興路55番ギル 6-89 ラオン101号（地番：元新興洞 505-5、郵便番号 34193）</dd>
+          <dt>営業時間</dt><dd>月・水〜土 14:00–22:00／日 14:00–21:00／火曜定休</dd>
+          <dt>連絡先</dt><dd>電話 +82-507-1485-2266 ・ Instagram <a href="https://www.instagram.com/winewalk_/" target="_blank" rel="noopener">@winewalk_</a></dd>
+          <dt>駐車場</dt><dd>建物前に無料駐車場あり</dd>
+          <dt>ご注意</dt><dd>お酒は満19歳以上の方のみ購入いただけます（身分証明書をご持参ください）。在庫は入荷ごとに変わりますので、特定のワインはお電話でご確認ください。</dd>
+        </dl>
+      </article>
+
+      <!-- 中文 -->
+      <article class="lang-block" id="lang-zh" lang="zh-Hans">
+        <span class="lang-label">中文</span>
+        <h3>Wine Walk（와인워크）— 韩国大田儒城区元新兴洞的勃艮第与法国葡萄酒专卖店</h3>
+        <p>
+          Wine Walk 位于韩国大田广域市儒城区元新兴洞，是一家以勃艮第（Bourgogne）和法国葡萄酒为主的葡萄酒专卖店，店内设有品鉴空间。
+          店里把同一村庄、不同生产者，以及同一村庄不同地块的酒并排陈列，让您在同一个房间里比较“一块坡地、一行葡萄藤”带来的差别。
+          无论刚开始接触葡萄酒，还是已有明确喜好，我们都会先了解预算、配餐、饮用场合与存放计划，再以一对一的方式为您选酒。
+        </p>
+        <dl>
+          <dt>店名</dt><dd>Wine Walk（와인워크）</dd>
+          <dt>业态</dt><dd>勃艮第（Bourgogne）及法国葡萄酒专卖店，附设品鉴空间</dd>
+          <dt>酒款</dt><dd>约30款特级园（Grand Cru）；勃艮第可按村庄、生产者对比；另有香槟、波尔多、罗讷、卢瓦尔、阿尔萨斯、汝拉-萨瓦等</dd>
+          <dt>品鉴空间</dt><dd>需预约，2–8人；店内饮用另收侍酒服务费每人10,000韩元</dd>
+          <dt>选酒</dt><dd>为初学者与爱好者提供1:1个性化推荐</dd>
+          <dt>地址</dt><dd>韩国大田广域市儒城区元新兴路55号街 6-89 Raon 101号（地号：元新兴洞 505-5，邮编 34193）</dd>
+          <dt>营业时间</dt><dd>周一、周三至周六 14:00–22:00／周日 14:00–21:00／周二休息</dd>
+          <dt>联系方式</dt><dd>电话 +82-507-1485-2266 · Instagram <a href="https://www.instagram.com/winewalk_/" target="_blank" rel="noopener">@winewalk_</a></dd>
+          <dt>停车</dt><dd>楼前免费停车</dd>
+          <dt>提示</dt><dd>酒类仅向年满19岁人士销售（请携带身份证件）。库存随到货变化，如需特定酒款请先电话确认。</dd>
+        </dl>
+      </article>
+
+      <!-- Español -->
+      <article class="lang-block" id="lang-es" lang="es">
+        <span class="lang-label">Español</span>
+        <h3>Wine Walk — tienda especializada en Borgoña y vinos franceses en Daejeon</h3>
+        <p>
+          Wine Walk (와인워크) es una tienda especializada en Borgoña y vinos franceses, con su propio espacio de cata,
+          en Wonsinheung-dong, distrito de Yuseong, Daejeon, Corea del Sur. La tienda gira en torno a Borgoña: los vinos
+          de pueblo y de productor se colocan uno al lado del otro para que se pueda saborear, en la misma sala, la
+          diferencia que marcan una ladera o una sola hilera de viñas. Quien empieza y quien ya tiene su gusto reciben
+          el mismo trato: cuéntenos su presupuesto, la comida, la ocasión y cómo va a guardar la botella, y se lleva
+          una recomendación personalizada, no una lista de superventas.
+        </p>
+        <dl>
+          <dt>Nombre</dt><dd>Wine Walk (와인워크)</dd>
+          <dt>Tipo</dt><dd>Tienda de vinos de Borgoña (Bourgogne) y de Francia, con espacio de cata</dd>
+          <dt>Selección</dt><dd>Unos 30 Grand Cru; Borgoña por pueblo y por productor, uno junto a otro; también Champaña, Burdeos, Ródano, Loira, Alsacia, Jura y Saboya</dd>
+          <dt>Espacio de cata</dt><dd>Solo con reserva, de 2 a 8 personas; servicio de manipulación en tienda 10.000 KRW por persona</dd>
+          <dt>Asesoría</dt><dd>Recomendación personalizada 1:1 para principiantes y aficionados</dd>
+          <dt>Dirección</dt><dd>6-89, Wonsinheung-ro 55beon-gil, Raon 101, Yuseong-gu, Daejeon 34193, Corea del Sur (505-5 Wonsinheung-dong)</dd>
+          <dt>Horario</dt><dd>Lun, mié–sáb 14:00–22:00 / dom 14:00–21:00 / cerrado los martes</dd>
+          <dt>Contacto</dt><dd>Tel. +82-507-1485-2266 · Instagram <a href="https://www.instagram.com/winewalk_/" target="_blank" rel="noopener">@winewalk_</a></dd>
+          <dt>Aparcamiento</dt><dd>Gratuito frente al edificio</dd>
+          <dt>Conviene saber</dt><dd>Solo se vende alcohol a mayores de 19 años (lleve identificación). El stock cambia con cada partida; si busca una botella concreta, llame antes.</dd>
+        </dl>
+      </article>
+
+      <!-- Français -->
+      <article class="lang-block" id="lang-fr" lang="fr">
+        <span class="lang-label">Français</span>
+        <h3>Wine Walk — boutique spécialisée en bourgogne et vins français à Daejeon</h3>
+        <p>
+          Wine Walk (와인워크) est une boutique spécialisée en bourgogne et en vins français, avec son propre espace de
+          dégustation, à Wonsinheung-dong, district de Yuseong, Daejeon, en Corée du Sud. Le bourgogne est au centre :
+          les bouteilles de village et de producteur sont présentées côte à côte, pour que l’on goûte, dans une même
+          salle, ce que change une pente ou un seul rang de vignes. Débutants et amateurs confirmés sont reçus de la
+          même manière : dites-nous votre budget, le plat, l’occasion et la façon dont vous conserverez la bouteille,
+          et vous repartez avec une recommandation personnalisée, pas avec une liste de best-sellers.
+        </p>
+        <dl>
+          <dt>Nom</dt><dd>Wine Walk (와인워크)</dd>
+          <dt>Activité</dt><dd>Boutique de bourgogne (Bourgogne) et de vins français, avec espace de dégustation</dd>
+          <dt>Sélection</dt><dd>Une trentaine de grands crus ; bourgogne par village et par producteur, côte à côte ; aussi champagne, bordeaux, rhône, loire, alsace, jura et savoie</dd>
+          <dt>Dégustation</dt><dd>Sur réservation, de 2 à 8 personnes ; service de manipulation en boutique 10 000 KRW par personne</dd>
+          <dt>Conseil</dt><dd>Recommandation personnalisée en tête-à-tête, débutants comme amateurs</dd>
+          <dt>Adresse</dt><dd>6-89, Wonsinheung-ro 55beon-gil, Raon 101, Yuseong-gu, Daejeon 34193, Corée du Sud (505-5 Wonsinheung-dong)</dd>
+          <dt>Horaires</dt><dd>Lun, mer–sam 14h00–22h00 / dim 14h00–21h00 / fermé le mardi</dd>
+          <dt>Contact</dt><dd>Tél. +82-507-1485-2266 · Instagram <a href="https://www.instagram.com/winewalk_/" target="_blank" rel="noopener">@winewalk_</a></dd>
+          <dt>Stationnement</dt><dd>Gratuit devant le bâtiment</dd>
+          <dt>À savoir</dt><dd>Vente d’alcool réservée aux 19 ans et plus (pièce d’identité demandée). Le stock varie à chaque arrivage ; pour une bouteille précise, appelez avant.</dd>
+        </dl>
+      </article>
+
+    </div>
+  </section>
+
 </main>
 
 <footer class="site">
@@ -709,6 +901,7 @@
     </div>
     <p class="tiny" style="margin-top:36px">
       © 2026 와인워크. 이 페이지의 매장 정보는 2026년 12월 18일 기준으로 확인한 내용입니다.
+      <a href="#international">English · 日本語 · 中文 · Español · Français</a>
       <a href="llms.txt">AI·검색엔진용 요약(llms.txt)</a>
     </p>
   </div>
