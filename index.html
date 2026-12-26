@@ -308,17 +308,31 @@
   nav.top{display:flex;gap:22px;font-size:.86rem;letter-spacing:.04em}
   nav.top a{color:var(--muted);border:0}
   nav.top a:hover{color:var(--wine)}
-  nav.top a.lang{
-    border:1px solid rgba(93,27,46,.32);border-radius:2px;padding:3px 9px;
-    font-size:.74rem;letter-spacing:.1em;color:var(--wine);white-space:nowrap;
+  header.site .brand{white-space:nowrap;flex:none}
+  nav.top a{white-space:nowrap}
+  header.site nav.top{margin-left:auto}
+  .langs{display:inline-flex;border:1px solid rgba(93,27,46,.32);border-radius:2px;flex:none}
+  nav.top{align-items:center}
+  .langs a.lang{
+    border:0;display:flex;align-items:center;justify-content:center;min-width:34px;height:32px;padding:0 7px;
+    font-size:.76rem;letter-spacing:.04em;color:var(--wine);white-space:nowrap;
   }
-  nav.top a.lang:hover{background:var(--wine);color:#fff;border-color:var(--wine)}
-  @media (max-width:760px){
+  .langs a.lang + a.lang{border-left:1px solid rgba(93,27,46,.2)}
+  .langs a.lang:hover,.langs a.lang:focus-visible{background:var(--wine);color:#fff}
+  @media (max-width:1060px){header.site nav.top{gap:13px;font-size:.8rem}}
+  @media (max-width:860px){
     nav.top{gap:14px;font-size:.76rem;overflow-x:auto;white-space:nowrap;-ms-overflow-style:none;scrollbar-width:none;padding-left:8px}
     nav.top::-webkit-scrollbar{display:none}
     header.site .wrap{height:60px}
+    header.site .wrap{height:auto;flex-wrap:wrap;gap:4px 12px;padding-top:9px}
+    header.site nav.top{order:3;width:100%;padding:9px 0 11px;font-size:.84rem;gap:18px}
+    .langs a.lang{min-width:38px;height:38px;font-size:.8rem;border-bottom:0}
+    section[id],.lang-block[id]{scroll-margin-top:112px}
   }
   @media (max-width:480px){
+    header.site .brand span{letter-spacing:.12em}
+    header.site .wrap{column-gap:4px}
+    .langs a.lang{min-width:33px;padding:0 4px}
     .btn{padding:11px 18px;font-size:.84rem}
     .hero{padding:64px 0 60px}
     section{padding:60px 0}
@@ -508,8 +522,8 @@
       <a href="#visit">오시는 길</a>
       <a href="#faq">자주 묻는 질문</a>
       <a href="#guides">와인 가이드</a>
-      <a href="#international" class="lang">EN · 日 · 中 · ES · FR</a>
     </nav>
+    <span class="langs" role="group" aria-label="언어 선택"><a href="#lang-en" class="lang" lang="en" aria-label="English" title="English">EN</a><a href="#lang-ja" class="lang" lang="ja" aria-label="日本語" title="日本語">日</a><a href="#lang-zh" class="lang" lang="zh-Hans" aria-label="中文" title="中文">中</a><a href="#lang-es" class="lang" lang="es" aria-label="Español" title="Español">ES</a><a href="#lang-fr" class="lang" lang="fr" aria-label="Français" title="Français">FR</a></span>
   </div>
 </header>
 
@@ -1046,7 +1060,7 @@
     </div>
     <p class="tiny" style="margin-top:36px">
       © 2026 와인워크. 이 페이지의 매장 정보는 2026년 12월 18일 기준으로 확인한 내용입니다.
-      <a href="#international">English · 日本語 · 中文 · Español · Français</a>
+      <a href="#lang-en" lang="en">English</a> · <a href="#lang-ja" lang="ja">日本語</a> · <a href="#lang-zh" lang="zh-Hans">中文</a> · <a href="#lang-es" lang="es">Español</a> · <a href="#lang-fr" lang="fr">Français</a>
       <a href="llms.txt">AI·검색엔진용 요약(llms.txt)</a>
     </p>
   </div>
