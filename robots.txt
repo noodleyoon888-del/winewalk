@@ -63,4 +63,4 @@ Allow: /
 # AI용 요약 문서
 # /llms.txt
 
-Sitemap: https://noodleyoon888-del.github.io/winewalk/sitemap.xml
+Sitemap: https://winewalkkorea.com/sitemap.xml
