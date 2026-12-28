@@ -1,20 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="와인워크">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#631d31"/>
-      <stop offset="1" stop-color="#2a0d17"/>
-    </linearGradient>
-    <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="0" y1="12.5" x2="0" y2="52">
-      <stop offset="0" stop-color="#f2d9a2"/>
-      <stop offset="0.55" stop-color="#e2be7c"/>
-      <stop offset="1" stop-color="#c39a54"/>
-    </linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
-  <rect x="3" y="3" width="58" height="58" rx="11.5" fill="none" stroke="#d8b878" stroke-opacity="0.5" stroke-width="1.6"/>
-  <path d="M19.5 12.5h25c0 11.2-5.2 18.6-12.5 19.9-7.3-1.3-12.5-8.7-12.5-19.9Z" fill="url(#gold)"/>
-  <path d="M32 32.4v15.4" fill="none" stroke="url(#gold)" stroke-width="3.6" stroke-linecap="round"/>
-  <path d="M22.5 50.2h19" fill="none" stroke="url(#gold)" stroke-width="3.6" stroke-linecap="round"/>
-  <path d="M23.5 17.2c1.5 5.6 4.5 9.8 8.2 11.6" fill="none" stroke="#fdf4e0" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
-  <path d="M22.2 12.5h19.6" fill="none" stroke="#7a2238" stroke-opacity="0.55" stroke-width="1.6" stroke-linecap="round"/>
+  <rect width="64" height="64" rx="14" fill="#fff"/>
+  <path d="M16.6 24.5C17 33.5 21.500 38 29 41.500H35C42.500 38 47 33.500 47.400 24.500Z" fill="#FF6B00"/>
+  <g fill="none" stroke="#000D6D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 8.500H42C45.500 8.500 47.500 16 47.500 22C47.500 32.500 42.500 37.500 35 41.500V49.500C41 50 45 51 45 53C45 55 39 56 32 56C25 56 19 55 19 53C19 51 23 50 29 49.500V41.500C21.500 37.500 16.500 32.500 16.500 22C16.500 16 18.500 8.500 22 8.500Z"/>
+    <path d="M16.800 24.500H47.200"/>
+  </g>
 </svg>
